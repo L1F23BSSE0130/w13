@@ -7,3 +7,13 @@ jobs:
     steps:
       - name: welcome Step
         run: echo "Welcume to GeiLand"
+  gei02:
+    runs-on: ubuntu-latest
+    steps:
+      - name: gei getails
+        run: |
+          echo "${{github.repository}}"
+          echo "${{github.acyot}}"
+          echo "${{github.event}}"
+          echo "${{runner.os}}"
+          echo "${{runner.arch}}"
