@@ -13,7 +13,7 @@ jobs:
       - name: gei getails
         run: |
           echo "${{github.repository}}"
-          echo "${{github.acyot}}"
+          echo "${{github.actor}}"
           echo "${{github.event}}"
           echo "${{runner.os}}"
           echo "${{runner.arch}}"
