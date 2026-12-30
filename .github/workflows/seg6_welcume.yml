@@ -1,0 +1,9 @@
+name: Welcume Gei
+on: 
+  workflow_dispatch:
+jobs:
+  geijob67:
+    runs-on: ubuntu-latest
+    steps:
+      - name: welcome Step
+        run: echo "Welcume to GeiLand"
